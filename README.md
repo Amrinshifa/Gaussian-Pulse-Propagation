@@ -63,7 +63,13 @@ Compare the simulation results with the theoretical calculations and discuss any
 
 
 ---
- Results to Record
+## Calculation
+<img width="1595" height="1600" alt="WhatsApp Image 2026-09-07 at 12 04 38 PM" src="https://github.com/user-attachments/assets/27d1b36f-b0e1-4dcb-ba98-208032069c63" />
+
+## Graph
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9a6f2cef-fe44-458e-bd89-e3ea87f07c12" />
+
+ ## Results 
 <img width="1448" height="1015" alt="Screenshot 2026-02-05 113211" src="https://github.com/user-attachments/assets/5a7b450e-e6d6-4efc-8c33-791775fdfa8c" />
 
 
